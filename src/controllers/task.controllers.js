@@ -1,4 +1,3 @@
-const { all } = require("../app.js");
 let task = require("../data/task.store.js");
 
 let currId = 1;
